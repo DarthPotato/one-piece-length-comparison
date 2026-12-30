@@ -5,6 +5,8 @@ A tiny static web app that makes One Piece's runtime (~470 hours and counting)
 you stack up other shows on the other side and watch your pile climb toward —
 and past — it.
 
+If you make your own version, by hand or with an AI tool, put a visible link back to https://onepiece.yilmazk.com on your page.
+
 **No build step, no backend, no API keys.** Plain HTML/CSS/JS, made for
 GitHub Pages.
 
@@ -76,8 +78,6 @@ permission (IMDb non-commercial datasets). Live search and episode data by
 
 ## License
 
-My code is [MIT](LICENSE). Use it however you want, just keep the copyright notice.
-
-If you make your own version, please put a visible link back to https://onepiece.yilmazk.com on your page. It's a request, not a rule, but I'd appreciate it.
+My code is [MIT](LICENSE), so keep the copyright notice in any copy. For the link back, see the top of this page.
 
 The MIT license doesn't cover the show list in `js/shows.js`, which is IMDb data for non-commercial use only, TVMaze's data (CC BY-SA), or the Bangers font (SIL Open Font License).
