@@ -73,3 +73,11 @@ ES modules.)
 Built-in list: information courtesy of [IMDb](https://www.imdb.com). Used with
 permission (IMDb non-commercial datasets). Live search and episode data by
 [TVMaze](https://www.tvmaze.com) (CC BY-SA).
+
+## License
+
+My code is [MIT](LICENSE). Use it however you want, just keep the copyright notice.
+
+If you make your own version, please put a visible link back to https://onepiece.yilmazk.com on your page. It's a request, not a rule, but I'd appreciate it.
+
+The MIT license doesn't cover the show list in `js/shows.js`, which is IMDb data for non-commercial use only, TVMaze's data (CC BY-SA), or the Bangers font (SIL Open Font License).
